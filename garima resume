@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garima Choudhary | Design Researcher & Innovation Lead</title>
+  <meta name="description" content="Garima Choudhary – Design Researcher & Innovation Lead specialising in visual communication, material-led product design, and craft-based social impact." />
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      margin: 0;
+      background: #ffffff;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin-top: 48px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 6px;
+    }
+    .headline {
+      font-size: 1.1rem;
+      color: #374151;
+      margin-bottom: 24px;
+    }
+    .links a {
+      margin-right: 16px;
+      text-decoration: none;
+      color: #2563eb;
+      font-weight: 500;
+    }
+    .section p {
+      margin-bottom: 16px;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .footer {
+      margin-top: 64px;
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+    .badge {
+      display: inline-block;
+      background: #f3f4f6;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin: 4px 6px 4px 0;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Garima Choudhary</h1>
+    <div class="headline">
+      Design Researcher & Innovation Lead | Visual Communication | Material-Led Product Design | Craft & Social Impact
+    </div>
+
+    <div class="links">
+      <a href="https://www.linkedin.com/in/garimachoudhary3/" target="_blank">LinkedIn</a>
+      <a href="https://www.behance.net/garimachoudhary3" target="_blank">Portfolio</a>
+      <a href="mailto:garimadesigns394@gmail.com">Email</a>
+    </div>
+
+    <h2>About</h2>
+    <div class="section">
+      <p>
+        I am a design researcher and innovation lead with over seven years of experience working across visual communication,
+        material-led product design, and craft-based social impact. My work sits at the intersection of design research and
+        hands-on making, with a strong focus on how material, culture, and context shape meaningful design outcomes.
+      </p>
+      <p>
+        I hold an M.Des from IIT Hyderabad (Silver Medalist – Highest CGPA) and formal training in ceramics, glass, and metal
+        from the Indian Institute of Crafts & Design (IICD), Jaipur. I work comfortably across research, experimentation,
+        and execution, contributing to projects that are thoughtful, context-driven, and socially relevant.
+      </p>
+    </div>
+
+    <h2>Core Expertise</h2>
+    <div class="section">
+      <span class="badge">Design Research & Ethnography</span>
+      <span class="badge">Design Strategy & Innovation</span>
+      <span class="badge">Visual Communication & Branding</span>
+      <span class="badge">Material-Led Product Design</span>
+      <span class="badge">Craft & Artisan Livelihoods</span>
+      <span class="badge">CSR & Social Innovation</span>
+      <span class="badge">Design Education & Mentorship</span>
+    </div>
+
+    <h2>Selected Experience</h2>
+    <ul>
+      <li><strong>Craft Design Expert – Livelihood & Social Innovation</strong>, Bhasha Centre (Paul Hamlyn Foundation–supported)</li>
+      <li><strong>Research Associate | Designer & Faculty</strong>, Indian Institute of Crafts & Design (IICD), Jaipur</li>
+      <li><strong>Freelance Visual Communication Designer</strong>, Penguin Random House</li>
+      <li><strong>Design Research & Documentation Consultant</strong>, British Council – Crafting Futures</li>
+      <li><strong>Guest Speaker</strong>, Michigan State University (USA)</li>
+    </ul>
+
+    <h2>Education</h2>
+    <ul>
+      <li><strong>M.Des (Silver Medalist – Highest CGPA)</strong>, Indian Institute of Technology (IIT) Hyderabad</li>
+      <li><strong>Bachelor’s Degree – Fired Materials (Ceramics, Glass & Metal)</strong>, Indian Institute of Crafts & Design (IICD), Jaipur</li>
+    </ul>
+
+    <h2>Availability</h2>
+    <p>
+      Open to India and international opportunities across design research, innovation, social impact, and academic contexts.
+      Happy to connect for collaborations, conversations, or roles aligned with research-led and material-driven design.
+    </p>
+
+    <div class="footer">
+      © Garima Choudhary · Resume Landing Page
+    </div>
+  </div>
+</body>
+</html>
